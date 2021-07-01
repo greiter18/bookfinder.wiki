@@ -1,4 +1,4 @@
-Gabriel Project: Books Search 
+# Gabriel Project: Books Search 
 Users => Auth (Splash Page => Welcome to the site) Sign in is optional - Nav Bar
 Search Bar
 Google Books API backend
@@ -6,16 +6,16 @@ Dashboard
 Saved Books
 Read Book
 Link to Books
-Research Tools
-Languages
+## Research Tools
+### Languages
 Javascript
-Backend
+### Backend
 Node / Express.js
-FrontEnd
+### FrontEnd
 React / redux
-Database
+### Database
 MongoDb
-Deploy
+### Deploy
 Heroku
 
 
