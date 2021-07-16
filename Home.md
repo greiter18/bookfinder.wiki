@@ -6,25 +6,6 @@ Dashboard
 Saved Books
 Read Book
 Link to Books
-## Research Tools
-### Languages
-Javascript
-### Backend
-Node / Express.js
-### FrontEnd
-React / redux
-### Database
-MongoDb
-### Deploy
-Heroku
 
 
-User
-Username
-password
-Saved books(book id)
-Readbook(book id)
-Books
-Author
-Title
-reviews
+[BackendRoute](https://github.com/greiter18/bookfinder/wiki)
