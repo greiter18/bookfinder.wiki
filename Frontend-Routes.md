@@ -14,7 +14,6 @@
 
 
 * /books/:book_id
-  * books
   * book information
 
 
