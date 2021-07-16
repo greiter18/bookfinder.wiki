@@ -8,8 +8,8 @@ Read Book
 Link to Books
 
 
-[Backend Routes](https://github.com/greiter18/bookfinder/wiki/BackEnd-Routes)
+* [Backend Routes](https://github.com/greiter18/bookfinder/wiki/BackEnd-Routes)
 
-[Frontend Routes](https://github.com/greiter18/bookfinder/wiki/Frontend-Routes)
+* [Frontend Routes](https://github.com/greiter18/bookfinder/wiki/Frontend-Routes)
 
-[Research Tools](https://github.com/greiter18/bookfinder/wiki/Research-Tools)
+* [Research Tools](https://github.com/greiter18/bookfinder/wiki/Research-Tools)
