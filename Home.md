@@ -1,11 +1,5 @@
-# Gabriel Project: Books Search 
-Users => Auth (Splash Page => Welcome to the site) Sign in is optional - Nav Bar
-Search Bar
-Google Books API backend
-Dashboard
-Saved Books
-Read Book
-Link to Books
+## Gabriel Project: Books Search 
+
 
 
 * [Backend Routes](https://github.com/greiter18/bookfinder/wiki/BackEnd-Routes)
@@ -13,3 +7,5 @@ Link to Books
 * [Frontend Routes](https://github.com/greiter18/bookfinder/wiki/Frontend-Routes)
 
 * [Research Tools](https://github.com/greiter18/bookfinder/wiki/Research-Tools)
+
+* [Schema](https://github.com/greiter18/bookfinder/wiki/Schema)
