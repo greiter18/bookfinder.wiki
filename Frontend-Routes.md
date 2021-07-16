@@ -14,7 +14,7 @@
 
 
 * /books/:book_id
-  * book information
+  * bookshowpage
 
 
 * /user_id/wishlist
