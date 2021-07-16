@@ -16,3 +16,12 @@
 */books/:book_id
   * books
   * book information
+
+
+* /user_id/wishlist
+  * wishlistIndex
+    * wishlistIndexItem
+
+* /user_id/readlist
+  * readlistIndex
+    * readlistIndexItem
