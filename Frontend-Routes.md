@@ -13,7 +13,7 @@
     * bookIndexItem
 
 
-*/books/:book_id
+* /books/:book_id
   * books
   * book information
 
