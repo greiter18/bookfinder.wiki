@@ -8,7 +8,11 @@
 * /signup 
   * Session form
 
+* /books/results
+  * bookIndex
+    * bookIndexItem
+
 
 */books/:book_id
-  * link to book
+  * books
   * book information
