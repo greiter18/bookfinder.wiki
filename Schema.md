@@ -11,16 +11,6 @@
 | created_at   | datetime        | presence    |
 
 
-## books
-
-| column      | Data Type | validations     |
-| :---        |    :----:   |          ---: |
-| id      | integer       | presence   |
-| title   | string        | presence    |
-| author   | string        | presence    |
-| link   | string        | presence    |
-| image   | string        | presence    |
-
 
 ## wishlist
 
