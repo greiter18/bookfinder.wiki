@@ -1,6 +1,7 @@
 * Root
   * App
     * SearchBar
+    * BookIndexItem
 
 * /login 
   * Session form
