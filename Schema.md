@@ -10,8 +10,6 @@
 | password  | string        | presence    |
 | created_at   | datetime        | presence    |
 
-
-
 ## wishlist
 
 | column      | Data Type | validations     |
@@ -19,6 +17,10 @@
 | id      | integer       | presence   |
 | book_id      | integer       | presence   |
 | user_id      | integer       | presence   |
+| author  | string        | presence    |
+| title  | string        | presence    |
+| bookImage  | string        | presence    |
+| link  | string        | presence    |
 | created_at   | datetime        | presence    |
 
 ## readlist
